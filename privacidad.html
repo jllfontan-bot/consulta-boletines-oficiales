@@ -28,13 +28,13 @@ footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--linea)
 
 <p><em>Antes «BOE · Legislación consolidada».</em></p>
 
-<p><strong>Última actualización:</strong> 6 de diciembre de 2026<br>
+<p><strong>Última actualización:</strong> 12 de diciembre de 2026<br>
 <strong>Responsable:</strong> José Luis López Fontán (desarrollador particular). Aplicación gratuita, sin ánimo de lucro.<br>
 <strong>Contacto:</strong> <a href="mailto:jllfontan@gmail.com">jllfontan@gmail.com</a></p>
 
 <h2>Resumen</h2>
 
-<p>La aplicación <strong>no recoge, no envía y no vende datos personales</strong>. No tiene cuentas de usuario, ni publicidad, ni analítica, ni telemetría. El desarrollador no recibe ningún dato de quien la usa. Los únicos datos personales que puede mostrar son los que publica el Boletín Oficial del Registro Mercantil (ver más abajo), y no los guarda en disco.</p>
+<p>La aplicación <strong>no recoge, no envía y no vende datos personales</strong>. No tiene cuentas de usuario, ni publicidad, ni analítica, ni telemetría. El desarrollador no recibe ningún dato de quien la usa. Los únicos datos personales que puede mostrar son los que publica el Boletín Oficial del Registro Mercantil y los nombres de las partes que aparecen en algunas resoluciones del Tribunal de Justicia de la UE (ver más abajo), y no guarda en disco ni unos ni otros.</p>
 
 <h2>Qué hace la aplicación</h2>
 
@@ -43,7 +43,7 @@ footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--linea)
 <ul>
   <li><strong>Agencia Estatal Boletín Oficial del Estado</strong> (<code>www.boe.es</code>): legislación consolidada, sentencias del Tribunal Constitucional publicadas en el BOE y, desde la versión 0.3.0, actos y anuncios de empresas del Boletín Oficial del Registro Mercantil (BORME).</li>
   <li><strong>Open Data Euskadi</strong> (<code>api.euskadi.eus</code>): normativa del Boletín Oficial del País Vasco.</li>
-  <li><strong>Oficina de Publicaciones de la Unión Europea</strong> (<code>publications.europa.eu</code>, repositorio CELLAR, base de EUR-Lex), desde la versión 0.4.0: reglamentos, directivas y decisiones de la Unión Europea.</li>
+  <li><strong>Oficina de Publicaciones de la Unión Europea</strong> (<code>publications.europa.eu</code>, repositorio CELLAR, base de EUR-Lex), desde la versión 0.4.0: reglamentos, directivas y decisiones de la Unión Europea; y sentencias, autos y conclusiones del Tribunal de Justicia y del Tribunal General de la UE (jurisprudencia del TJUE, ver más abajo).</li>
   <li><strong>CENDOJ</strong> (<code>www.poderjudicial.es</code>): solo cuando el usuario autoriza expresamente una búsqueda concreta (ver más abajo).</li>
 </ul>
 
@@ -54,19 +54,33 @@ footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--linea)
 <p>En la pantalla «Buscar en todas» solo se consultan las fuentes que el usuario marca (al abrir, solo la legislación estatal del BOE):</p>
 
 <ul>
-  <li>El texto escrito en «¿Qué buscas?» <strong>solo se envía al BOE y a la Oficina de Publicaciones de la UE</strong>. En la búsqueda en inglés se envían las palabras escritas en su campo propio.</li>
+  <li>El texto escrito en «¿Qué buscas?» <strong>solo se envía al BOE y a la Oficina de Publicaciones de la UE</strong> (normativa). En la búsqueda en inglés se envían las palabras escritas en su campo propio.</li>
+  <li>La casilla «TJUE» no recibe el texto general: a la Oficina de Publicaciones de la UE se envía solo lo escrito en su campo propio (un número de asunto, un ECLI, un número CELEX o palabras del título).</li>
   <li>Para las sentencias del Tribunal Constitucional y para el BORME se descargan los sumarios de las fechas elegidas (máximo 31 días), y la comparación se hace en el propio ordenador.</li>
   <li>Para el País Vasco solo se envían a Open Data Euskadi el año y el mes; el texto se filtra en el propio ordenador.</li>
   <li>El BORME no recibe ni usa el texto general: solo se busca por la denominación de empresa escrita en su campo.</li>
-  <li>Al CENDOJ no se envía nada al buscar (ver más abajo).</li>
+  <li>Al CENDOJ y a HUDOC no se envía nada al buscar (ver más abajo).</li>
   <li>Lo marcado y escrito en esa pantalla se conserva solo en memoria, mientras la aplicación está abierta.</li>
 </ul>
 
 <p>A la Oficina de Publicaciones de la UE se envían las palabras del título que el usuario busca, o el número del acto (CELEX) que se deduce de la cita, siglas o número que escribe o que aparece en un escrito verificado. Nunca el texto del escrito. Los enlaces a EUR-Lex y al Diario Oficial de la UE se abren, si el usuario los pulsa, en su propio navegador.</p>
 
-<h2>Sentencias del TEDH y del TJUE (citas del TEDH desde la versión 0.5.0; casillas «TEDH» y «TJUE» desde la 0.5.1)</h2>
+<h2>Jurisprudencia del Tribunal de Justicia de la UE (TJUE)</h2>
 
-<p>La aplicación <strong>no se conecta a HUDOC ni a InfoCuria</strong> (Tribunal de Justicia de la UE) ni les envía nada, tampoco desde la pantalla «Buscar en todas», cuyas casillas «TEDH (HUDOC)» y «TJUE (InfoCuria)» solo muestran un número de demanda, de asunto o un ECLI para copiar. Las citas del TEDH se localizan en el propio ordenador y se muestran sin el nombre de las partes. Los botones «Abrir HUDOC en mi navegador» y «Abrir InfoCuria en mi navegador» abren el buscador vacío en el navegador del usuario; lo que este escriba allí se rige por las condiciones de HUDOC o de InfoCuria. Las anotaciones del usuario se guardan solo en memoria.</p>
+<p>La aplicación consulta las sentencias, autos y conclusiones del Tribunal de Justicia y del Tribunal General en la <strong>Oficina de Publicaciones de la UE</strong> (<code>publications.europa.eu</code>, repositorio CELLAR), la misma fuente que la normativa europea. <strong>No se conecta a InfoCuria ni a EUR-Lex.</strong></p>
+
+<p><strong>En resumen: esta versión no guarda nada del TJUE en el ordenador.</strong> Lo consultado se queda solo en memoria mientras la aplicación está abierta. Si un usuario quiere conservar una resolución, la aplicación le da la opción de guardarla él mismo, una a una, donde elija, asumiendo la responsabilidad de ese archivo y de los datos personales que contenga (ver «Guardar una resolución en el ordenador»).</p>
+
+<ul>
+  <li><strong>Qué se envía:</strong> desde la pestaña «TJUE» y desde la casilla «TJUE» de «Buscar en todas», lo que el usuario escribe en el campo del TJUE: un número de asunto, un ECLI o un número CELEX (la aplicación comprueba su forma antes de enviarlo) o palabras del título. Al verificar un escrito, solo el asunto, el ECLI o el CELEX de cada cita: la fecha y el tipo de resolución citados se comparan en el propio ordenador, y nunca se envían el texto del escrito ni el nombre de las partes. La aplicación pide, junto a cada campo, no buscar nunca por el nombre de una persona (al buscar por palabras no se puede impedir técnicamente).</li>
+  <li><strong>Datos personales en las resoluciones:</strong> los títulos y los textos de algunas resoluciones (sobre todo antiguas) contienen nombres de las partes, tal como los publica la Oficina de Publicaciones. La aplicación los muestra porque forman parte del documento, y <strong>no los guarda en disco</strong>: búsquedas, fichas y textos del TJUE se quedan solo en memoria mientras la aplicación está abierta.</li>
+  <li><strong>Enlaces:</strong> los botones «Abrir en EUR-Lex» y «Abrir el asunto en InfoCuria» abren esas páginas en el navegador del usuario, solo si los pulsa; el enlace a InfoCuria lleva únicamente el número de asunto. Lo que ocurra allí se rige por las condiciones de EUR-Lex y del Tribunal de Justicia de la UE.</li>
+  <li><strong>Guardar una resolución en el ordenador:</strong> es una opción de cada usuario, para los documentos que considere pertinentes. A petición suya, una cada vez, la aplicación guarda una resolución como archivo de texto en el lugar que él elige con el diálogo del sistema. Antes le avisa de que puede contener datos personales (nombres de las partes) y de que, al guardarla, asume la responsabilidad de su uso y de borrarla cuando ya no la necesite. El nombre propuesto lleva solo el número de asunto, nunca el de las partes. La aplicación no vuelve a leer ese archivo ni lo envía a ningún sitio.</li>
+</ul>
+
+<h2>Sentencias del TEDH (citas desde la versión 0.5.0; casilla «TEDH» desde la 0.5.1)</h2>
+
+<p>La aplicación <strong>no se conecta a HUDOC</strong> (Tribunal Europeo de Derechos Humanos) ni le envía nada, tampoco desde la pantalla «Buscar en todas», cuya casilla «TEDH (HUDOC)» solo muestra un número de demanda o un ECLI para copiar. Las citas del TEDH se localizan en el propio ordenador y se muestran sin el nombre de las partes. El botón «Abrir HUDOC en mi navegador» abre el buscador vacío en el navegador del usuario; lo que este escriba allí se rige por las condiciones de HUDOC. Las anotaciones del usuario se guardan solo en memoria.</p>
 
 <h2>Datos personales que publica el BORME (desde la versión 0.3.0)</h2>
 
@@ -95,10 +109,11 @@ footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--linea)
 <h2>Qué se guarda en el ordenador</h2>
 
 <ul>
-  <li>Una <strong>caché</strong> de las respuestas del BOE, de Open Data Euskadi y de la Oficina de Publicaciones de la UE, en la carpeta de datos de la aplicación del usuario, para no repetir consultas. Del BORME solo se guardan los sumarios y los índices alfabéticos de sociedades de cada día (sin nombres de personas); los actos y anuncios, nunca. Puede borrarse desinstalando la aplicación o borrando esa carpeta.</li>
+  <li>Una <strong>caché</strong> de las respuestas del BOE, de Open Data Euskadi y de la Oficina de Publicaciones de la UE (solo de la normativa europea), en la carpeta de datos de la aplicación del usuario, para no repetir consultas. Del BORME solo se guardan los sumarios y los índices alfabéticos de sociedades de cada día (sin nombres de personas); los actos y anuncios, nunca. <strong>De la jurisprudencia del TJUE, nada.</strong> Cada vez que arranca, la aplicación borra de esa caché las respuestas de más de 30 días (ninguna se usa pasado ese plazo). Puede borrarse entera desinstalando la aplicación o borrando esa carpeta.</li>
+  <li><strong>Nada de lo que la aplicación descarga se guarda en la caché del navegador interno</strong> (Chromium) en el que funciona: las consultas se hacen sin esa caché. Las versiones hasta la 0.5.1 sí podían dejar allí copias de lo descargado; por eso, al arrancar, la aplicación vacía esa caché.</li>
   <li>Un <strong>registro local de las búsquedas autorizadas en el CENDOJ</strong> (archivo <code>cendoj-autorizaciones.jsonl</code> en la misma carpeta): para cada búsqueda que el usuario autorizó, solo la fecha y hora, el número de resolución y el tipo de órgano. Sirve para que el usuario pueda demostrar que cada consulta se hizo a petición suya. No contiene nada de los resultados y no sale nunca del ordenador. <strong>El usuario puede consultarlo, exportarlo y borrarlo en cualquier momento</strong> desde la propia aplicación (pantalla «Verificar escrito», «Registro de las búsquedas que has autorizado»; el borrado pide confirmación y elimina el archivo).</li>
   <li>Las anotaciones que el usuario escriba a mano (&quot;Verificada por mí en el CENDOJ&quot;, ROJ, ECLI) se guardan solo en memoria mientras la aplicación está abierta.</li>
-  <li>Nada más. La aplicación no lee otros archivos del ordenador, y fuera de su carpeta de datos solo escribe la copia del registro que el usuario exporte, en el lugar que él elija.</li>
+  <li>Nada más. La aplicación no lee otros archivos del ordenador, y fuera de su carpeta de datos solo escribe lo que el usuario decide guardar, en el lugar que él elige: la copia del registro del CENDOJ que exporte o una resolución del TJUE que guarde.</li>
 </ul>
 
 <h2>Menores</h2>
