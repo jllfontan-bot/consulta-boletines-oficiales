@@ -1,7 +1,9 @@
 Condiciones de uso — Consulta Boletines Oficiales - Legislación consolidada
 
-Última actualización: 12 de diciembre de 2026
+Última actualización: 14 de diciembre de 2026
 Contacto: jllfontan@gmail.com
+
+Estas condiciones se publican también en gallego y en inglés como traducción de cortesía. Si hay alguna diferencia entre las versiones, manda la versión en castellano.
 
 Estas condiciones se suman a la licencia MIT del programa (que permite usar, copiar y modificar el código) y regulan cómo se usa la aplicación frente a las fuentes que consulta: el BOE (incluido el BORME), Open Data Euskadi (BOPV), la Oficina de Publicaciones de la Unión Europea (CELLAR: normativa europea y jurisprudencia del Tribunal de Justicia de la UE), el buscador público del CENDOJ y, solo para abrirlos en tu navegador, HUDOC (Tribunal Europeo de Derechos Humanos), EUR-Lex e InfoCuria (Tribunal de Justicia de la Unión Europea). Se muestran también en la Ayuda de la aplicación.
 

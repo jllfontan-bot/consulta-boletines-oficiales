@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="gl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidade — Consulta Boletines Oficiales - Legislación consolidada (aplicación de escritorio)</title>
+<link rel="alternate" hreflang="es" href="../privacidad.html">
+<link rel="alternate" hreflang="gl" href="../gl/privacidade.html">
+<link rel="alternate" hreflang="en" href="../en/privacy.html">
+<style>
+:root { --fondo: #fbfaf7; --texto: #1d1d1b; --suave: #5b5b57; --linea: #dedbd2; --acento: #1f3a5f; --enlace: #1f4f8f; }
+@media (prefers-color-scheme: dark) {
+  :root { --fondo: #17191c; --texto: #e9e7e1; --suave: #a7a49c; --linea: #33363b; --acento: #9db8dc; --enlace: #9cc3f5; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fondo); color: var(--texto); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 46rem; margin: 0 auto; padding: 2rem 1rem 3rem; }
+h1 { font-size: 1.6rem; line-height: 1.25; color: var(--acento); margin: 0 0 1rem; }
+h2 { font-size: 1.2rem; margin: 2rem 0 .5rem; padding-top: 1rem; border-top: 1px solid var(--linea); }
+a { color: var(--enlace); }
+code { font-family: ui-monospace, Consolas, monospace; font-size: .92em; overflow-wrap: anywhere; }
+li { margin: .35rem 0; }
+nav { font-size: .95rem; margin-bottom: 1.5rem; color: var(--suave); }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--linea); font-size: .9rem; color: var(--suave); }
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="Idioma"><a href="../privacidad.html" hreflang="es" lang="es">Castellano</a> · <strong>Galego</strong> · <a href="../en/privacy.html" hreflang="en" lang="en">English</a></nav>
+<nav><a href="../gl/">Consulta Boletines Oficiales - Legislación consolidada</a> · <a href="privacidade.html">Política de privacidade</a> · <a href="condicions.html">Condicións de uso</a></nav>
+<h1>Política de privacidade — Consulta Boletines Oficiales - Legislación consolidada (aplicación de escritorio)</h1>
+
+<p><em>Antes «BOE · Legislación consolidada».</em></p>
+
+<p><strong>Esta é unha tradución de cortesía. Se hai algunha diferenza entre as versións, manda a versión en castelán.</strong></p>
+
+<p><strong>Última actualización:</strong> 14 de decembro de 2026<br>
+<strong>Responsable:</strong> José Luis López Fontán (desenvolvedor particular). Aplicación gratuíta, sen ánimo de lucro.<br>
+<strong>Contacto:</strong> <a href="mailto:jllfontan@gmail.com">jllfontan@gmail.com</a></p>
+
+<h2>Resumo</h2>
+
+<p>A aplicación <strong>non recolle, non envía e non vende datos persoais</strong>. Non ten contas de usuario, nin publicidade, nin analítica, nin telemetría. O desenvolvedor non recibe ningún dato de quen a usa. Os únicos datos persoais que pode mostrar son os que publica o «Boletín Oficial del Registro Mercantil» e os nomes das partes que aparecen nalgunhas resolucións do Tribunal de Xustiza da UE (ver máis abaixo), e non garda no disco nin uns nin outros.</p>
+
+<h2>Que fai a aplicación</h2>
+
+<p>Consulta fontes públicas de lexislación española e da Unión Europea e mostra os resultados no ordenador do usuario:</p>
+
+<ul>
+  <li><strong>Axencia Estatal Boletín Oficial do Estado</strong> (<code>www.boe.es</code>): lexislación consolidada, sentenzas do Tribunal Constitucional publicadas no BOE e, desde a versión 0.3.0, actos e anuncios de empresas do «Boletín Oficial del Registro Mercantil» (BORME).</li>
+  <li><strong>Open Data Euskadi</strong> (<code>api.euskadi.eus</code>): normativa do «Boletín Oficial del País Vasco».</li>
+  <li><strong>«Oficina de Publicaciones de la Unión Europea»</strong> (<code>publications.europa.eu</code>, repositorio CELLAR, base de EUR-Lex), desde a versión 0.4.0: regulamentos, directivas e decisións da Unión Europea; e sentenzas, autos e conclusións do Tribunal de Xustiza e do «Tribunal General» da UE (xurisprudencia do TXUE, ver máis abaixo).</li>
+  <li><strong>CENDOJ</strong> (<code>www.poderjudicial.es</code>): só cando o usuario autoriza expresamente unha busca concreta (ver máis abaixo).</li>
+</ul>
+
+<p>As buscas e os textos que o usuario escribe ou pega (por exemplo, un escrito para verificar as súas citas) procésanse <strong>no seu propio ordenador</strong>. Para resolver cada cita, a aplicación envíalles a esas fontes oficiais unicamente os termos de busca necesarios (por exemplo, o nome ou o número dunha norma), nunca o escrito completo. Esas peticións réxense polas condicións de cada organismo; coma calquera servidor web, cada un recibe o enderezo IP e os datos técnicos habituais da conexión.</p>
+
+<h2>Busca en varias fontes e Unión Europea (desde a versión 0.4.0)</h2>
+
+<p>Na pantalla «Buscar en todas» só se consultan as fontes que marca o usuario (ao abrir, só a lexislación estatal do BOE):</p>
+
+<ul>
+  <li>O texto escrito en «Que buscas?» <strong>só se envía ao BOE e á «Oficina de Publicaciones de la UE»</strong> (normativa). Na busca en inglés envíanse as palabras escritas no seu campo propio.</li>
+  <li>A caixa «TXUE» non recibe o texto xeral: á «Oficina de Publicaciones de la UE» envíase só o escrito no seu campo propio (un número de asunto, un ECLI, un número CELEX ou palabras do título).</li>
+  <li>Para as sentenzas do Tribunal Constitucional e para o BORME descárganse os sumarios das datas escollidas (máximo 31 días), e a comparación faise no propio ordenador.</li>
+  <li>Para o País Vasco só se lle envían a Open Data Euskadi o ano e o mes; o texto fíltrase no propio ordenador.</li>
+  <li>O BORME non recibe nin usa o texto xeral: só se busca pola denominación de empresa escrita no seu campo.</li>
+  <li>Ao CENDOJ e a HUDOC non se lles envía nada ao buscar (ver máis abaixo).</li>
+  <li>O marcado e escrito nesa pantalla consérvase só en memoria, mentres a aplicación está aberta.</li>
+</ul>
+
+<p>Á «Oficina de Publicaciones de la UE» envíanse as palabras do título que busca o usuario, ou o número do acto (CELEX) que se deduce da cita, siglas ou número que escribe ou que aparece nun escrito verificado. Nunca o texto do escrito. As ligazóns a EUR-Lex e ao «Diario Oficial de la Unión Europea» ábrense, se o usuario as preme, no seu propio navegador.</p>
+
+<h2>Xurisprudencia do Tribunal de Xustiza da UE (TXUE)</h2>
+
+<p>A aplicación consulta as sentenzas, autos e conclusións do Tribunal de Xustiza e do «Tribunal General» na <strong>«Oficina de Publicaciones de la UE»</strong> (<code>publications.europa.eu</code>, repositorio CELLAR), a mesma fonte que a normativa europea. <strong>Non se conecta a InfoCuria nin a EUR-Lex.</strong></p>
+
+<p><strong>En resumo: esta versión non garda nada do TXUE no ordenador.</strong> O consultado queda só en memoria mentres a aplicación está aberta. Se un usuario quere conservar unha resolución, a aplicación dálle a opción de gardala el mesmo, unha a unha, onde escolla, asumindo a responsabilidade dese ficheiro e dos datos persoais que conteña (ver «Gardar unha resolución no ordenador»).</p>
+
+<ul>
+  <li><strong>Que se envía:</strong> desde a lapela «TXUE» e desde a caixa «TXUE» de «Buscar en todas», o que o usuario escribe no campo do TXUE: un número de asunto, un ECLI ou un número CELEX (a aplicación comproba a súa forma antes de envialo) ou palabras do título. Ao verificar un escrito, só o asunto, o ECLI ou o CELEX de cada cita: a data e o tipo de resolución citados compáranse no propio ordenador, e nunca se envían o texto do escrito nin o nome das partes. A aplicación pide, xunto a cada campo, non buscar nunca polo nome dunha persoa (ao buscar por palabras non se pode impedir tecnicamente).</li>
+  <li><strong>Datos persoais nas resolucións:</strong> os títulos e os textos dalgunhas resolucións (sobre todo antigas) conteñen nomes das partes, tal como os publica a «Oficina de Publicaciones». A aplicación móstraos porque forman parte do documento, e <strong>non os garda no disco</strong>: buscas, fichas e textos do TXUE quedan só en memoria mentres a aplicación está aberta.</li>
+  <li><strong>Ligazóns:</strong> os botóns «Abrir en EUR-Lex» e «Abrir o asunto en InfoCuria» abren esas páxinas no navegador do usuario, só se os preme; a ligazón a InfoCuria leva unicamente o número de asunto. O que ocorra alí réxese polas condicións de EUR-Lex e do Tribunal de Xustiza da UE.</li>
+  <li><strong>Gardar unha resolución no ordenador:</strong> é unha opción de cada usuario, para os documentos que considere pertinentes. Por petición súa, unha cada vez, a aplicación garda unha resolución como ficheiro de texto no lugar que el escolle co diálogo do sistema. Antes avísao de que pode conter datos persoais (nomes das partes) e de que, ao gardala, asume a responsabilidade do seu uso e de borrala cando xa non a precise. O nome proposto leva só o número de asunto, nunca o das partes. A aplicación non volve ler ese ficheiro nin o envía a ningún sitio.</li>
+</ul>
+
+<h2>Sentenzas do TEDH (citas desde a versión 0.5.0; caixa «TEDH» desde a 0.5.1)</h2>
+
+<p>A aplicación <strong>non se conecta a HUDOC</strong> (Tribunal Europeo de Dereitos Humanos) nin lle envía nada, tampouco desde a pantalla «Buscar en todas», cuxa caixa «TEDH (HUDOC)» só mostra un número de demanda ou un ECLI para copiar. As citas do TEDH localízanse no propio ordenador e móstranse sen o nome das partes. O botón «Abrir HUDOC no meu navegador» abre o buscador baleiro no navegador do usuario; o que este escriba alí réxese polas condicións de HUDOC. As anotacións do usuario gárdanse só en memoria.</p>
+
+<h2>Datos persoais que publica o BORME (desde a versión 0.3.0)</h2>
+
+<p>O BORME publica, por mandato legal e para a publicidade mercantil, os actos inscritos e os anuncios das empresas, que inclúen nomes de persoas (administradores, apoderados, socios únicos, liquidadores…). A aplicación móstraos porque forman parte do acto publicado, con estas limitacións:</p>
+
+<ul>
+  <li><strong>Só se busca pola denominación da empresa</strong>, nunca polo nome dunha persoa: a busca compárase coa cabeceira de cada acto ou co título do anuncio, non co seu texto.</li>
+  <li>A denominación buscada <strong>non se envía a ningún sitio</strong>: a aplicación descarga do BOE o sumario de cada día, o seu índice alfabético de sociedades e os documentos da provincia onde aparece a empresa, ou da provincia escollida (máximo 31 días por busca), e fai a comparación no propio ordenador.</li>
+  <li>Só se mostran os actos da empresa buscada, nunca o documento completo dunha provincia.</li>
+  <li><strong>Os actos e anuncios non se gardan no disco</strong>: só en memoria, mentres a aplicación está aberta. Na caché só se gardan o sumario diario do BORME e o seu índice alfabético de sociedades, que non conteñen nomes de persoas.</li>
+  <li>Quen use a aplicación debe tratar eses datos só para a finalidade para a que se publican, con pleno respecto ao Regulamento (UE) 2016/679 (RXPD) e á Lei orgánica 3/2018 (LOPDGDD), como esixen as condicións de reutilización do BOE.</li>
+</ul>
+
+<h2>Busca no CENDOJ (só se o usuario a autoriza, unha a unha)</h2>
+
+<p>Desde a versión 0.2.1, a pantalla «Verificar escrito» (e, desde a 0.4.0, tamén «Buscar en todas») permite buscar unha sentenza do Tribunal Supremo, a Audiencia Nacional, un Tribunal Superior de Xustiza ou unha Audiencia Provincial no buscador público do «Centro de Documentación Judicial» (CENDOJ, <code>www.poderjudicial.es</code>, do Consello Xeral do Poder Xudicial, CXPX).</p>
+
+<ul>
+  <li><strong>Só ocorre se o usuario o autoriza expresamente en cada busca.</strong> Antes, a aplicación mostra unha xanela cos valores exactos que se enviarán; sen premer «Autorizar esta busca» non se abre nin se envía nada. Cada autorización serve para unha soa busca.</li>
+  <li><strong>Que se envía e a quen:</strong> ao CENDOJ (<code>www.poderjudicial.es</code>), unicamente o <strong>número de resolución</strong> e o <strong>tipo de órgano</strong> (por exemplo, «Tribunal Supremo»), e só cando o usuario preme «Buscar». Nunca o texto do escrito, nin datas, nin datos do usuario.</li>
+  <li><strong>Como:</strong> a aplicación abre a páxina do buscador do CENDOJ nun panel visible, cunha sesión de navegación illada que non se garda no disco e se borra ao pechar o panel, enche eses dous campos e <strong>non preme «Buscar»</strong>: a busca lánzaa o propio usuario con ese botón. O usuario ve a páxina igual que no seu navegador. Coma calquera páxina web, o CENDOJ recibe o enderezo IP e os datos técnicos habituais do navegador; esa consulta réxese polas condicións e a política de privacidade do CXPX.</li>
+  <li><strong>Que fai a aplicación co resultado:</strong> nada. Non le, non garda, non resume nin reenvía os resultados; non pasa de páxina nin descarga documentos. As ligazóns que o usuario abra fóra do CENDOJ, ou os documentos que queira descargar, ábrense no seu propio navegador.</li>
+  <li><strong>Alternativa manual:</strong> o usuario pode, en vez de autorizar, copiar os valores e facer a busca el mesmo no seu navegador.</li>
+</ul>
+
+<h2>Que se garda no ordenador</h2>
+
+<ul>
+  <li>Unha <strong>caché</strong> das respostas do BOE, de Open Data Euskadi e da «Oficina de Publicaciones de la UE» (só da normativa europea), no cartafol de datos da aplicación do usuario, para non repetir consultas. Do BORME só se gardan os sumarios e os índices alfabéticos de sociedades de cada día (sen nomes de persoas); os actos e anuncios, nunca. <strong>Da xurisprudencia do TXUE, nada.</strong> Cada vez que arranca, a aplicación borra desa caché as respostas de máis de 30 días (ningunha se usa pasado ese prazo). Pódese borrar enteira desinstalando a aplicación ou borrando ese cartafol.</li>
+  <li><strong>Nada do que a aplicación descarga se garda na caché do navegador interno</strong> (Chromium) no que funciona: as consultas fanse sen esa caché. As versións ata a 0.5.1 si podían deixar alí copias do descargado; por iso, ao arrancar, a aplicación baleira esa caché.</li>
+  <li>Un <strong>rexistro local das buscas autorizadas no CENDOJ</strong> (ficheiro <code>cendoj-autorizaciones.jsonl</code> no mesmo cartafol): para cada busca que o usuario autorizou, só a data e a hora, o número de resolución e o tipo de órgano. Serve para que o usuario poida demostrar que cada consulta se fixo por petición súa. Non contén nada dos resultados e non sae nunca do ordenador. <strong>O usuario pode consultalo, exportalo e borralo en calquera momento</strong> desde a propia aplicación (pantalla «Verificar escrito», «Rexistro das buscas que autorizaches»; o borrado pide confirmación e elimina o ficheiro).</li>
+  <li>Desde a versión 1.1.0, un ficheiro de <strong>preferencias</strong> (<code>preferencias.json</code>, no mesmo cartafol) <strong>só co idioma da interface</strong> (castelán, galego ou inglés) e unha marca que indica que a aplicación xa fixo a primeira escolla de idioma. Non contén nada máis e non sae nunca do ordenador.</li>
+  <li>As anotacións que o usuario escriba a man («Verificada por min no CENDOJ», ROJ, ECLI) gárdanse só en memoria mentres a aplicación está aberta.</li>
+  <li>Nada máis. A aplicación non le outros ficheiros do ordenador, e fóra do seu cartafol de datos só escribe o que o usuario decide gardar, no lugar que el escolle: a copia do rexistro do CENDOJ que exporte ou unha resolución do TXUE que garde.</li>
+</ul>
+
+<h2>Idiomas (desde a versión 1.1.0)</h2>
+
+<p>A interface está en castelán, galego e inglés. Os textos que veñen de fontes españolas (BOE, Tribunal Constitucional, BORME e BOPV) móstranse sempre en castelán, tal como se publican; a normativa da UE e a xurisprudencia do TXUE pódense consultar en castelán ou en inglés.</p>
+
+<h2>Menores</h2>
+
+<p>A aplicación é unha ferramenta de consulta xurídica e non está dirixida a menores. Non recolle datos de ninguén.</p>
+
+<h2>Cambios</h2>
+
+<p>Calquera cambio desta política publicarase neste mesmo enderezo, coa súa data.</p>
+<footer>Aplicación gratuíta para Windows, dun desenvolvedor particular. Non é unha aplicación oficial do BOE nin de ningún organismo público. Contacto: <a href="mailto:jllfontan@gmail.com">jllfontan@gmail.com</a>.</footer>
+</main>
+</body>
+</html>

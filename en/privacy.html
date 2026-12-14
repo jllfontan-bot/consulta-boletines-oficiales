@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy — Consulta Boletines Oficiales - Legislación consolidada (desktop app)</title>
+<link rel="alternate" hreflang="es" href="../privacidad.html">
+<link rel="alternate" hreflang="gl" href="../gl/privacidade.html">
+<link rel="alternate" hreflang="en" href="../en/privacy.html">
+<style>
+:root { --fondo: #fbfaf7; --texto: #1d1d1b; --suave: #5b5b57; --linea: #dedbd2; --acento: #1f3a5f; --enlace: #1f4f8f; }
+@media (prefers-color-scheme: dark) {
+  :root { --fondo: #17191c; --texto: #e9e7e1; --suave: #a7a49c; --linea: #33363b; --acento: #9db8dc; --enlace: #9cc3f5; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fondo); color: var(--texto); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 46rem; margin: 0 auto; padding: 2rem 1rem 3rem; }
+h1 { font-size: 1.6rem; line-height: 1.25; color: var(--acento); margin: 0 0 1rem; }
+h2 { font-size: 1.2rem; margin: 2rem 0 .5rem; padding-top: 1rem; border-top: 1px solid var(--linea); }
+a { color: var(--enlace); }
+code { font-family: ui-monospace, Consolas, monospace; font-size: .92em; overflow-wrap: anywhere; }
+li { margin: .35rem 0; }
+nav { font-size: .95rem; margin-bottom: 1.5rem; color: var(--suave); }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--linea); font-size: .9rem; color: var(--suave); }
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="Language"><a href="../privacidad.html" hreflang="es" lang="es">Castellano</a> · <a href="../gl/privacidade.html" hreflang="gl" lang="gl">Galego</a> · <strong>English</strong></nav>
+<nav><a href="../en/">Consulta Boletines Oficiales - Legislación consolidada</a> · <a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of use</a></nav>
+<h1>Privacy policy — Consulta Boletines Oficiales - Legislación consolidada (desktop app)</h1>
+
+<p><em>Formerly “BOE · Legislación consolidada”.</em></p>
+
+<p><strong>This is a courtesy translation. If there is any difference between the versions, the Spanish version prevails.</strong></p>
+
+<p><strong>Last updated:</strong> 14 December 2026<br>
+<strong>Person responsible:</strong> José Luis López Fontán (individual developer). Free, non-profit app.<br>
+<strong>Contact:</strong> <a href="mailto:jllfontan@gmail.com">jllfontan@gmail.com</a></p>
+
+<h2>Summary</h2>
+
+<p>The app <strong>does not collect, send or sell personal data</strong>. It has no user accounts, no advertising, no analytics and no telemetry. The developer receives no data from its users. The only personal data it may display are those published in the Official Gazette of the Commercial Registry (BORME) and the names of the parties that appear in some decisions of the Court of Justice of the European Union (see below), and it does not store either of them on disk.</p>
+
+<h2>What the app does</h2>
+
+<p>It queries public sources of Spanish and European Union law and displays the results on the user’s computer:</p>
+
+<ul>
+  <li><strong>State Agency Official State Gazette</strong> (Agencia Estatal Boletín Oficial del Estado, <code>www.boe.es</code>): consolidated legislation, judgments of the Constitutional Court of Spain published in the Official State Gazette (BOE) and, since version 0.3.0, company acts and notices from the Official Gazette of the Commercial Registry (BORME).</li>
+  <li><strong>Open Data Euskadi</strong> (<code>api.euskadi.eus</code>): legislation from the “Boletín Oficial del País Vasco” (BOPV).</li>
+  <li><strong>Publications Office of the European Union</strong> (<code>publications.europa.eu</code>, CELLAR repository, the database behind EUR-Lex), since version 0.4.0: European Union regulations, directives and decisions; and judgments, orders and Advocates General’s Opinions of the Court of Justice and the General Court of the European Union (case law of the CJEU, see below).</li>
+  <li><strong>CENDOJ</strong> (Judicial Documentation Centre of the General Council of the Judiciary, <code>www.poderjudicial.es</code>): only when the user expressly authorizes a specific search (see below).</li>
+</ul>
+
+<p>Searches and texts that the user types or pastes (for example, a document whose citations are to be checked) are processed <strong>on the user’s own computer</strong>. To resolve each citation, the app sends those official sources only the search terms needed (for example, the name or number of a law), never the whole document. Those requests are governed by each body’s terms; like any web server, each one receives the IP address and the usual technical connection data.</p>
+
+<h2>Search across several sources and European Union (since version 0.4.0)</h2>
+
+<p>On the “Search all sources” screen, only the sources the user ticks are queried (on opening, only state legislation from the BOE):</p>
+
+<ul>
+  <li>The text typed in “What are you looking for?” <strong>is sent only to the BOE and to the Publications Office of the EU</strong> (legislation). For the search in English, the words typed in its own field are sent.</li>
+  <li>The “CJEU” box does not receive the general text: only what is typed in its own field is sent to the Publications Office of the EU (a case number, an ECLI, a CELEX number or words from the title).</li>
+  <li>For judgments of the Constitutional Court and for the BORME, the daily summaries for the chosen dates are downloaded (31 days at most), and the comparison is done on the computer itself.</li>
+  <li>For the Basque Country, only the year and month are sent to Open Data Euskadi; the text is filtered on the computer itself.</li>
+  <li>The BORME neither receives nor uses the general text: it is searched only by the company name typed in its own field.</li>
+  <li>Nothing is sent to CENDOJ or HUDOC when searching (see below).</li>
+  <li>What is ticked and typed on that screen is kept only in memory while the app is open.</li>
+</ul>
+
+<p>The Publications Office of the EU receives the title words the user searches for, or the number of the act (CELEX) derived from the citation, acronym or number the user types or that appears in a checked document. Never the text of the document. Links to EUR-Lex and to the Official Journal of the EU open, if the user clicks them, in the user’s own browser.</p>
+
+<h2>Case law of the Court of Justice of the European Union (CJEU)</h2>
+
+<p>The app retrieves judgments, orders and Advocates General’s Opinions of the Court of Justice and the General Court from the <strong>Publications Office of the EU</strong> (<code>publications.europa.eu</code>, CELLAR repository), the same source as for EU legislation. <strong>It does not connect to InfoCuria or EUR-Lex.</strong></p>
+
+<p><strong>In short: this version stores nothing from the CJEU on the computer.</strong> What is retrieved stays only in memory while the app is open. If users want to keep a decision, the app lets them save it themselves, one at a time, wherever they choose, taking responsibility for that file and for the personal data it may contain (see “Saving a decision on the computer”).</p>
+
+<ul>
+  <li><strong>What is sent:</strong> from the “CJEU” tab and from the “CJEU” box of “Search all sources”, what the user types in the CJEU field: a case number, an ECLI or a CELEX number (the app checks its format before sending it) or words from the title. When checking a document, only the case number, the ECLI or the CELEX of each citation: the date and type of decision cited are compared on the computer itself, and neither the text of the document nor the names of the parties are ever sent. Next to each field, the app asks users never to search by a person’s name (when searching by words, this cannot be prevented technically).</li>
+  <li><strong>Personal data in decisions:</strong> the titles and texts of some decisions (especially older ones) contain the names of the parties, as published by the Publications Office. The app displays them because they are part of the document, and <strong>does not store them on disk</strong>: CJEU searches, records and texts stay only in memory while the app is open.</li>
+  <li><strong>Links:</strong> the “Open in EUR-Lex” and “Open the case in InfoCuria” buttons open those pages in the user’s browser, only if clicked; the InfoCuria link carries only the case number. What happens there is governed by the terms of EUR-Lex and of the Court of Justice of the EU.</li>
+  <li><strong>Saving a decision on the computer:</strong> this is each user’s choice, for the documents they consider relevant. At the user’s request, one at a time, the app saves a decision as a text file in the place the user chooses in the system dialog. Beforehand, it warns that the decision may contain personal data (names of the parties) and that, by saving it, the user takes responsibility for its use and for deleting it when no longer needed. The suggested file name contains only the case number, never the names of the parties. The app does not read that file again or send it anywhere.</li>
+</ul>
+
+<h2>Judgments of the ECHR (citations since version 0.5.0; “ECHR” box since 0.5.1)</h2>
+
+<p>The app <strong>does not connect to HUDOC</strong> (European Court of Human Rights) or send it anything, not even from the “Search all sources” screen, whose “ECHR (HUDOC)” box only shows an application number or an ECLI to copy. Citations of the ECHR are located on the computer itself and displayed without the names of the parties. The “Open HUDOC in my browser” button opens the empty search page in the user’s browser; whatever the user types there is governed by HUDOC’s terms. The user’s notes are kept only in memory.</p>
+
+<h2>Personal data published in the BORME (since version 0.3.0)</h2>
+
+<p>The BORME publishes, by law and for the purposes of commercial publicity, registered acts and company notices, which include names of individuals (directors, “apoderados”, sole shareholders, liquidators…). The app displays them because they are part of the published act, with these limitations:</p>
+
+<ul>
+  <li><strong>Searches are made only by company name</strong>, never by a person’s name: the search is compared with the heading of each act or the title of the notice, not with its text.</li>
+  <li>The company name searched for <strong>is not sent anywhere</strong>: the app downloads from the BOE the summary for each day, its alphabetical index of companies and the documents for the province where the company appears, or for the chosen province (31 days at most per search), and makes the comparison on the computer itself.</li>
+  <li>Only the acts of the company searched for are displayed, never a province’s entire document.</li>
+  <li><strong>Acts and notices are not stored on disk</strong>: only in memory while the app is open. The cache keeps only the BORME daily summary and its alphabetical index of companies, which contain no names of individuals.</li>
+  <li>Users must process those data only for the purpose for which they are published, in full compliance with Regulation (EU) 2016/679 (GDPR) and Spanish “Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales” (LOPDGDD), as required by the BOE’s reuse conditions.</li>
+</ul>
+
+<h2>Searching CENDOJ (only if the user authorizes it, one by one)</h2>
+
+<p>Since version 0.2.1, the “Check a document” screen (and, since 0.4.0, also “Search all sources”) allows users to search for a judgment of the Spanish Supreme Court, the National High Court, a High Court of Justice or a Provincial Court in the public search engine of the Judicial Documentation Centre (CENDOJ, <code>www.poderjudicial.es</code>, of the General Council of the Judiciary, CGPJ).</p>
+
+<ul>
+  <li><strong>It happens only if the user expressly authorizes it for each search.</strong> Beforehand, the app shows a window with the exact values that will be sent; unless “Authorize this search” is clicked, nothing is opened or sent. Each authorization is valid for one search only.</li>
+  <li><strong>What is sent and to whom:</strong> to CENDOJ (<code>www.poderjudicial.es</code>), only the <strong>decision number</strong> and the <strong>type of court</strong> (for example, “Supreme Court”), and only when the user clicks &quot;Buscar&quot; (Search) on that page. Never the text of the document, dates or user data.</li>
+  <li><strong>How:</strong> the app opens the CENDOJ search page in a visible panel, with an isolated browsing session that is not stored on disk and is deleted when the panel is closed, fills in those two fields and <strong>does not click &quot;Buscar&quot; (Search)</strong>: the user starts the search with that button. The user sees the page just as in their own browser. Like any web page, CENDOJ receives the IP address and the usual technical browser data; that query is governed by the terms and privacy policy of the CGPJ.</li>
+  <li><strong>What the app does with the result:</strong> nothing. It does not read, store, summarize or forward the results; it does not move to other result pages or download documents. Links the user opens outside CENDOJ, or documents the user wishes to download, open in the user’s own browser.</li>
+  <li><strong>Manual alternative:</strong> instead of authorizing, the user can copy the values and run the search in their own browser.</li>
+</ul>
+
+<h2>What is stored on the computer</h2>
+
+<ul>
+  <li>A <strong>cache</strong> of the responses from the BOE, Open Data Euskadi and the Publications Office of the EU (EU legislation only), in the user’s app data folder, to avoid repeating queries. From the BORME, only each day’s summaries and alphabetical indexes of companies are stored (without names of individuals); acts and notices, never. <strong>From CJEU case law, nothing.</strong> Each time it starts, the app deletes responses older than 30 days from that cache (none is used after that period). The cache can be deleted entirely by uninstalling the app or deleting that folder.</li>
+  <li><strong>Nothing the app downloads is stored in the cache of the built-in browser</strong> (Chromium) on which it runs: queries are made without that cache. Versions up to 0.5.1 could leave copies of downloaded content there; for that reason, the app empties that cache when it starts.</li>
+  <li>A <strong>local log of the searches authorized in CENDOJ</strong> (file <code>cendoj-autorizaciones.jsonl</code> in the same folder): for each search the user authorized, only the date and time, the decision number and the type of court. It allows users to show that each query was made at their request. It contains nothing from the results and never leaves the computer. <strong>Users can view, export and delete it at any time</strong> from the app itself (“Check a document” screen, “Log of the searches you have authorized”; deletion asks for confirmation and removes the file).</li>
+  <li>Since version 1.1.0, a <strong>preferences</strong> file (<code>preferencias.json</code>, in the same folder) <strong>containing only the interface language</strong> (Spanish, Galician or English) and a flag showing that the app has already made its first choice of language. It contains nothing else and never leaves the computer.</li>
+  <li>Notes the user writes by hand (“Verified by me in CENDOJ”, ROJ, ECLI) are kept only in memory while the app is open.</li>
+  <li>Nothing else. The app does not read any other files on the computer, and outside its data folder it writes only what the user decides to save, in the place the user chooses: the copy of the CENDOJ log the user exports or a CJEU decision the user saves.</li>
+</ul>
+
+<h2>Languages (since version 1.1.0)</h2>
+
+<p>The interface is available in Spanish, Galician and English. Texts that come from Spanish sources (BOE, Constitutional Court, BORME and BOPV) are always displayed in Spanish, as published; EU legislation and CJEU case law can be consulted in Spanish or English.</p>
+
+<h2>Children</h2>
+
+<p>The app is a legal research tool and is not directed at children. It collects no data from anyone.</p>
+
+<h2>Changes</h2>
+
+<p>Any change to this policy will be published at this same address, with its date.</p>
+<footer>Free app for Windows by an individual developer. It is not an official app of the BOE or of any public body. Contact: <a href="mailto:jllfontan@gmail.com">jllfontan@gmail.com</a>.</footer>
+</main>
+</body>
+</html>

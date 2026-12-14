@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Política de privacidad — Consulta Boletines Oficiales - Legislación consolidada (aplicación de escritorio)</title>
+<link rel="alternate" hreflang="es" href="privacidad.html">
+<link rel="alternate" hreflang="gl" href="gl/privacidade.html">
+<link rel="alternate" hreflang="en" href="en/privacy.html">
 <style>
 :root { --fondo: #fbfaf7; --texto: #1d1d1b; --suave: #5b5b57; --linea: #dedbd2; --acento: #1f3a5f; --enlace: #1f4f8f; }
 @media (prefers-color-scheme: dark) {
@@ -23,14 +26,17 @@ footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--linea)
 </head>
 <body>
 <main>
+<nav aria-label="Idioma"><strong>Castellano</strong> · <a href="gl/privacidade.html" hreflang="gl" lang="gl">Galego</a> · <a href="en/privacy.html" hreflang="en" lang="en">English</a></nav>
 <nav><a href="./">Consulta Boletines Oficiales - Legislación consolidada</a> · <a href="privacidad.html">Política de privacidad</a> · <a href="condiciones.html">Condiciones de uso</a></nav>
 <h1>Política de privacidad — Consulta Boletines Oficiales - Legislación consolidada (aplicación de escritorio)</h1>
 
 <p><em>Antes «BOE · Legislación consolidada».</em></p>
 
-<p><strong>Última actualización:</strong> 12 de diciembre de 2026<br>
+<p><strong>Última actualización:</strong> 14 de diciembre de 2026<br>
 <strong>Responsable:</strong> José Luis López Fontán (desarrollador particular). Aplicación gratuita, sin ánimo de lucro.<br>
 <strong>Contacto:</strong> <a href="mailto:jllfontan@gmail.com">jllfontan@gmail.com</a></p>
+
+<p>Esta política se publica también en gallego y en inglés como traducción de cortesía. Si hay alguna diferencia entre las versiones, manda la versión en castellano.</p>
 
 <h2>Resumen</h2>
 
@@ -112,9 +118,14 @@ footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--linea)
   <li>Una <strong>caché</strong> de las respuestas del BOE, de Open Data Euskadi y de la Oficina de Publicaciones de la UE (solo de la normativa europea), en la carpeta de datos de la aplicación del usuario, para no repetir consultas. Del BORME solo se guardan los sumarios y los índices alfabéticos de sociedades de cada día (sin nombres de personas); los actos y anuncios, nunca. <strong>De la jurisprudencia del TJUE, nada.</strong> Cada vez que arranca, la aplicación borra de esa caché las respuestas de más de 30 días (ninguna se usa pasado ese plazo). Puede borrarse entera desinstalando la aplicación o borrando esa carpeta.</li>
   <li><strong>Nada de lo que la aplicación descarga se guarda en la caché del navegador interno</strong> (Chromium) en el que funciona: las consultas se hacen sin esa caché. Las versiones hasta la 0.5.1 sí podían dejar allí copias de lo descargado; por eso, al arrancar, la aplicación vacía esa caché.</li>
   <li>Un <strong>registro local de las búsquedas autorizadas en el CENDOJ</strong> (archivo <code>cendoj-autorizaciones.jsonl</code> en la misma carpeta): para cada búsqueda que el usuario autorizó, solo la fecha y hora, el número de resolución y el tipo de órgano. Sirve para que el usuario pueda demostrar que cada consulta se hizo a petición suya. No contiene nada de los resultados y no sale nunca del ordenador. <strong>El usuario puede consultarlo, exportarlo y borrarlo en cualquier momento</strong> desde la propia aplicación (pantalla «Verificar escrito», «Registro de las búsquedas que has autorizado»; el borrado pide confirmación y elimina el archivo).</li>
+  <li>Desde la versión 1.1.0, un archivo de <strong>preferencias</strong> (<code>preferencias.json</code>, en la misma carpeta) <strong>solo con el idioma de la interfaz</strong> (castellano, gallego o inglés) y una marca que indica que la aplicación ya hizo la primera elección de idioma. No contiene nada más y no sale nunca del ordenador.</li>
   <li>Las anotaciones que el usuario escriba a mano (&quot;Verificada por mí en el CENDOJ&quot;, ROJ, ECLI) se guardan solo en memoria mientras la aplicación está abierta.</li>
   <li>Nada más. La aplicación no lee otros archivos del ordenador, y fuera de su carpeta de datos solo escribe lo que el usuario decide guardar, en el lugar que él elige: la copia del registro del CENDOJ que exporte o una resolución del TJUE que guarde.</li>
 </ul>
+
+<h2>Idiomas (desde la versión 1.1.0)</h2>
+
+<p>La interfaz está en castellano, gallego e inglés. Los textos que vienen de fuentes españolas (BOE, Tribunal Constitucional, BORME y BOPV) se muestran siempre en castellano, tal como se publican; la normativa de la UE y la jurisprudencia del TJUE pueden consultarse en castellano o en inglés.</p>
 
 <h2>Menores</h2>
 
